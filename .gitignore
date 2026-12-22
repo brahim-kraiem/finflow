@@ -20,3 +20,8 @@ target/
 # Operating system
 .DS_Store
 Thumbs.db
+
+# Personal learning materials
+docs/*
+docs/learning/
+docs/interview-questions/
